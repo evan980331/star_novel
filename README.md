@@ -9,7 +9,7 @@ Penana：https://www.penana.com/story/216000/說好一起當吊車尾-妳神化�
 
 | 路徑 | 用途 |
 |---|---|
-| `novel/chapters/` | 解析後正文 #000–#059（保持原文，不改寫） |
+| `novel/chapters/` | 解析後正文 #000–#065（保持原文，不改寫） |
 | `novel/source/` | 原始 DOCX／PDF／封面與 Penana 同步資料（唯讀） |
 | `novel/canon/` | 已確認設定：人物、世界、能力、武器、派系、地點、關係、術語、時間線 |
 | `novel/plot/` | 當前弧線、未來規劃（[PROPOSED]）、伏筆、未解問題 |
@@ -28,6 +28,6 @@ Penana：https://www.penana.com/story/216000/說好一起當吊車尾-妳神化�
 
 ## 狀態
 
-- 正文：#000–#059（60 章）
-- 作者後續規劃：#060–#070（[PROPOSED]，見 `novel/plot/future.md`）
-- 最近資料更新：2026-12-28 依正文逐章核對重建時間線與人物認知（見 `docs/DATA_UPDATE_2026-12-28.md`）
+- 正文：#000–#065（66 章）
+- 作者後續規劃：#066–#070（[PROPOSED]，見 `novel/plot/future.md`；#060–#065 已發布）
+- 最近資料更新：2026-12-30 同步 Penana 已發布 #060–#065 正文並更新時間線、人物與當前弧線（見 `docs/DATA_UPDATE_2026-12-30.md`）
